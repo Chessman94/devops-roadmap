@@ -1,1 +1,1 @@
-# Week1 : Linux & Bash Scripting
+# Week 1: Linux & Bash Scripting
