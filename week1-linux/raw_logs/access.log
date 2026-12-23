@@ -1,0 +1,7 @@
+10.0.1.12 - GET /api/users 200 45ms
+10.0.1.45 - POST /api/login 401 120ms
+10.0.1.12 - GET /api/orders 500 980ms
+10.0.1.88 - GET /api/products 200 30ms
+10.0.1.45 - POST /api/login 401 115ms
+10.0.1.99 - DELETE /api/admin 403 60ms
+
