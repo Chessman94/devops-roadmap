@@ -1,0 +1,5 @@
+2026-12-23 08:10:01 INFO  [auth-service] User login succeeded: user=rahul
+2026-12-23 08:12:15 ERROR [db-service] Connection timeout on port 5432
+2026-12-23 08:14:40 WARN  [api-gateway] High latency detected: 820ms
+2026-12-23 08:15:02 ERROR [auth-service] Invalid token for user=guest
+2026-12-23 08:18:30 INFO  [payment-service] Transaction completed: id=991
